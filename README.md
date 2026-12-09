@@ -12,10 +12,10 @@ To practise subnetting: given an IP address and a CIDR notation, calculate a net
   - Usable host range
 
 ## Calculations
-| Starting IP / CIDR | Subnet mask | Network ID | Broadcast | Host range |
-|---|---|---|---|---|
-| 192.168.20.0/26 | 255.255.255.254 | 192.168.20.160 | 192.168.20.191 | 192.168.20.161 - 192.168.20.190 |
-| 192.168.10.0/27 | 255.255.255.254 | 192.168.10.0 | 192.168.10.31 | 192.168.10.1 - 192.168.10.30 |
+| Network ID | Subnet mask | Broadcast | Host range |
+|---|---|---|---|
+| 192.168.20.160 | 255.255.255.224 | 192.168.20.191 | 192.168.20.161 - 192.168.20.190 |
+| 192.168.10.0 | 255.255.255.224 | 192.168.10.31 | 192.168.10.1 - 192.168.10.30 |
 
 ## Packet Tracer setup
 
